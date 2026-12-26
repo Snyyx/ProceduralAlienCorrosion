@@ -1,0 +1,47 @@
+# Unreal Engine generated files. Keep Content, including World Partition actors.
+/Unreal/*/Binaries/
+/Unreal/*/DerivedDataCache/
+/Unreal/*/Intermediate/
+/Unreal/*/Saved/
+/Unreal/*/Content/backup/
+/Unreal/*/Plugins/**/Intermediate/
+/Unreal/*/*.sln
+/Unreal/*/*.slnx
+/Unreal/*/.vsconfig
+/Unreal/*/*.VC.db
+.vs/
+.idea/
+
+# Houdini backups, simulations and exports
+/Houdini/backup/
+/Houdini/cache/
+/Houdini/exports/
+/Houdini/**/*.bgeo*
+/Houdini/**/*.vdb
+/Houdini/**/*.sim
+__pycache__/
+*.py[cod]
+
+# Maya temporary files, renders and simulation caches
+/Maya/**/autosave/
+/Maya/**/incrementalSave/
+/Maya/**/images/
+/Maya/**/movies/
+/Maya/**/renderData/
+/Maya/**/cache/
+/Maya/**/mayaRenderLog.txt
+/Maya/**/*.sw
+/Maya/**/*.mel.bak
+/Maya/**/*.abc
+/Maya/**/*.bif
+/Maya/**/*.bgeo
+/Maya/**/*.vdb
+/Maya/**/*.mc
+/Maya/**/*.mcx
+
+# OS and editor files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
